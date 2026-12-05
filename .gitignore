@@ -1,0 +1,20 @@
+backend/.env
+backend/.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Backup files
+*.backup
+*.nvidia-backup
+*.ollama-backup
+
+# Build output
+frontend/dist/
+frontend/node_modules/
